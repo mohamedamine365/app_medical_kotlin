@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Medical App</string>
+    <string name="welcome_message">Votre santé, notre priorité</string>
+    <string name="login">Connexion</string>
+    <string name="register">Créer un compte</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+</resources>

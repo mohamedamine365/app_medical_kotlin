@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.medical_app1">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Medical App"
+        android:theme="@style/Theme.Medical_app1"
+        tools:targetApi="31">
+
+        <!-- LoginActivity est l'activité principale -->
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activity.RegisterActivity" />
+        <activity android:name=".activity.PatientDashboardActivity" />
+        <activity android:name=".activity.MedecinDashboardActivity" />
+        <activity android:name=".activity.SecretaireDashboardActivity" />
+
+        <!-- SUPPRIMEZ MainActivity s'il existe -->
+    </application>
+</manifest>

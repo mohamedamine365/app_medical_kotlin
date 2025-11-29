@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/item_background"
+    android:layout_margin="4dp">
+
+    <TextView
+        android:id="@+id/tvNomMedecin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dr. Pierre Dupont"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvSpecialite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cardiologie"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="p.dupont@hopital.fr"
+        android:layout_marginTop="2dp"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvTelephone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="01 23 45 67 89"
+        android:layout_marginTop="2dp"
+        android:textSize="12sp" />
+
+</LinearLayout>

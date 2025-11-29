@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Consultation Médicale"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/etDiagnostic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Diagnostic"
+        android:minLines="3"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etPrescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Prescription"
+        android:minLines="2"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes médicales"
+        android:minLines="4"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnSauvegarder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sauvegarder la consultation" />
+
+</LinearLayout>
